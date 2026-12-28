@@ -1,16 +1,26 @@
-# PropanVibe
+## My projects
 
-I’m Propan. I design and build apps for the Linux desktop. I care about readable text, keyboard navigation and the little details that make an app feel at home in GNOME.
+I like interfaces that leave room for larger text and let me reach every button with the keyboard.
 
-## Propan Track
+<p align="center">
+  <a href="https://github.com/PropanVibe/propan-track">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PropanVibe/propan-track/a5f5639d1d7a9d1e6facfe8034b59c1ba2916018/docs/images/card-night.webp">
+      <img src="https://raw.githubusercontent.com/PropanVibe/propan-track/a5f5639d1d7a9d1e6facfe8034b59c1ba2916018/docs/images/card-day.webp" width="600" alt="Explore Propan Track — a song card with cover art, artist, title and album.">
+    </picture>
+  </a>
+</p>
 
-With Track, you can copy the artist and title of the song that’s playing or paste a card with the cover art into a chat.
+<h3 align="center">
+  <a href="https://github.com/PropanVibe/propan-track"><img src="https://raw.githubusercontent.com/PropanVibe/propan-track/a5f5639d1d7a9d1e6facfe8034b59c1ba2916018/data/dev.propan.Track.svg" width="32" height="32" align="absmiddle" alt=""> Propan Track</a>
+</h3>
 
-[Get Track for Debian 13](https://github.com/PropanVibe/propan-track/releases/latest) · [Source code](https://github.com/PropanVibe/propan-track) · [Руководство на русском](https://github.com/PropanVibe/propan-track/blob/main/README.ru.md)
+<p align="center">
+  Share what’s playing as a card with cover art, or copy the artist and title as text.
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PropanVibe/propan-track/a5f5639d1d7a9d1e6facfe8034b59c1ba2916018/docs/images/card-night.webp">
-  <img src="https://raw.githubusercontent.com/PropanVibe/propan-track/a5f5639d1d7a9d1e6facfe8034b59c1ba2916018/docs/images/card-day.webp" width="560" alt="Example of a Propan Track card with album art on the left and the artist, song title and album on the right.">
-</picture>
+<p align="center">
+  <a href="https://github.com/PropanVibe/propan-track/releases/latest"><strong>Get Track for Debian 13</strong></a>
+</p>
 
-You can reach me at [propanvibe@gmail.com](mailto:propanvibe@gmail.com).
+[propanvibe@gmail.com](mailto:propanvibe@gmail.com)
